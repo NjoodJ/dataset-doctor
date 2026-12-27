@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" width="100%"></p>
+
 # dataset-doctor 🩺
 
 **A LangGraph multi-agent system that examines a dataset before you train on it.** It finds the errors that quietly inflate or ruin a model (leaked labels, train/test overlap, label typos, mislabeled rows, duplicates, extreme values), fixes the safe ones, and writes a fix plan for the rest.
